@@ -1,7 +1,7 @@
 {
-  "latestCheckpoint": "missing-checkpoint-2026-11-01_13-06-31.json",
-  "latestCheckpointUrl": "https://raw.githubusercontent.com/ndricimrr/bilmenu/refs/heads/main/webapp/missing-meals/missing-checkpoint-2026-11-01_13-06-31.json",
-  "totalCheckpoints": 8,
-  "lastUpdated": "2026-11-01T13:06:31Z",
+  "latestCheckpoint": "missing-checkpoint-2026-12-02_01-58-03.json",
+  "latestCheckpointUrl": "https://raw.githubusercontent.com/ndricimrr/bilmenu/refs/heads/main/webapp/missing-meals/missing-checkpoint-2026-12-02_01-58-03.json",
+  "totalCheckpoints": 9,
+  "lastUpdated": "2026-12-02T01:58:03Z",
   "generatedBy": "GitHub Actions"
 }
