@@ -1,0 +1,962 @@
+[
+  {
+    "date": "07.12.2026",
+    "dayOfWeek": "Monday",
+    "lunch": [
+      {
+        "tr": "Sebze Çorba",
+        "en": "Vegetable Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Etli Nohut",
+        "en": "Chickpeas with Meat",
+        "isVegan": false
+      },
+      {
+        "tr": "Nohut",
+        "en": "Chickpeas",
+        "isVegan": true
+      },
+      {
+        "tr": "Karaköy Pilavı",
+        "en": "Karaköy Rice",
+        "isVegan": false
+      },
+      {
+        "tr": "Turşu",
+        "en": "Pickles",
+        "isVegan": false
+      }
+    ],
+    "dinner": [
+      {
+        "tr": "Alaca Çorba",
+        "en": "Alaca Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Tatlı Ekşi Soslu Tavuk (Patates Tava)",
+        "en": "Sweet and Sour Chicken (Fried Potatoes)",
+        "isVegan": false
+      },
+      {
+        "tr": "Kayseri Köfte (Sebze Haşlama)",
+        "en": "Kayseri Meatballs (Boiled Vegetables)",
+        "isVegan": true
+      },
+      {
+        "tr": "Mevsim Salata",
+        "en": "Seasonal Salad",
+        "isVegan": false
+      },
+      {
+        "tr": "Sakızlı Muhallebi",
+        "en": "Mastic Pudding",
+        "isVegan": false
+      }
+    ],
+    "alternative": [
+      {
+        "tr": "Süleymaniye Çorba",
+        "en": "Süleymaniye Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Fırın Köfte",
+        "en": "Baked Meatballs",
+        "isVegan": false
+      },
+      {
+        "tr": "Elbasan Tava",
+        "en": "Elbasan Pan",
+        "isVegan": false
+      },
+      {
+        "tr": "Kuskus Pilavı",
+        "en": "Couscous",
+        "isVegan": false
+      },
+      {
+        "tr": "Kaşarlı Cevizli Erişte",
+        "en": "Noodles with Cheese and Walnuts",
+        "isVegan": false
+      },
+      {
+        "tr": "Havuç Kızartma (Yoğurt)",
+        "en": "Fried Carrots (Yogurt)",
+        "isVegan": false
+      },
+      {
+        "tr": "Amasra Salata",
+        "en": "Amasra Salad",
+        "isVegan": false
+      },
+      {
+        "tr": "Yoğurt",
+        "en": "Yogurt",
+        "isVegan": false
+      },
+      {
+        "tr": "Profiterol",
+        "en": "Profiterole",
+        "isVegan": false
+      },
+      {
+        "tr": "Muzlu Puding",
+        "en": "Banana Pudding",
+        "isVegan": false
+      },
+      {
+        "tr": "Baklava",
+        "en": "Baklava",
+        "isVegan": false
+      },
+      {
+        "tr": "Elma",
+        "en": "Apple",
+        "isVegan": false
+      }
+    ]
+  },
+  {
+    "date": "08.12.2026",
+    "dayOfWeek": "Tuesday",
+    "lunch": [
+      {
+        "tr": "Tel Şehriye Çorba",
+        "en": "Vermicelli Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Fırın Palamut (Patates Kavurma,Tere-Roka)",
+        "en": "Baked Bonito (Roasted Potatoes, Cress-Arugula)",
+        "isVegan": false
+      },
+      {
+        "tr": "Karnabahar",
+        "en": "Cauliflower",
+        "isVegan": true
+      },
+      {
+        "tr": "Zeytinyağlı Barbunya",
+        "en": "Kidney Beans in Olive Oil",
+        "isVegan": false
+      },
+      {
+        "tr": "Tahinli Islak Kek",
+        "en": "Wet Cake with Tahini",
+        "isVegan": false
+      }
+    ],
+    "dinner": [
+      {
+        "tr": "Romen Çorba",
+        "en": "Roman Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Kıymalı Fırın Patates",
+        "en": "Baked Potatoes with Minced Meat",
+        "isVegan": false
+      },
+      {
+        "tr": "Fırın Patates",
+        "en": "Baked Potatoes",
+        "isVegan": true
+      },
+      {
+        "tr": "Fesleğen Soslu Makarna",
+        "en": "Pasta with Basil Sauce",
+        "isVegan": false
+      },
+      {
+        "tr": "Bahçe Salata",
+        "en": "Garden Salad",
+        "isVegan": false
+      }
+    ],
+    "alternative": [
+      {
+        "tr": "Köylü Çorba",
+        "en": "Peasant Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Tavuklu Çökertme Kebap",
+        "en": "Çökertme Kebab with Chicken",
+        "isVegan": false
+      },
+      {
+        "tr": "Sebzeli Köfte",
+        "en": "Vegetable Meatballs",
+        "isVegan": false
+      },
+      {
+        "tr": "Su Böreği",
+        "en": "Water Pastry",
+        "isVegan": false
+      },
+      {
+        "tr": "Mengen Pilavı",
+        "en": "Mengen Rice",
+        "isVegan": false
+      },
+      {
+        "tr": "Zeytinyağlı Kereviz",
+        "en": "Celery in Olive Oil",
+        "isVegan": false
+      },
+      {
+        "tr": "Kış Salata",
+        "en": "Winter Salad",
+        "isVegan": false
+      },
+      {
+        "tr": "Yoğurt",
+        "en": "Yogurt",
+        "isVegan": false
+      },
+      {
+        "tr": "Ejder Tatlısı",
+        "en": "Dragon Dessert",
+        "isVegan": false
+      },
+      {
+        "tr": "Meyveli Muhallebi",
+        "en": "Fruity Pudding",
+        "isVegan": false
+      },
+      {
+        "tr": "İstiridye Tatlısı",
+        "en": "Oyster Dessert",
+        "isVegan": false
+      },
+      {
+        "tr": "Mandalina",
+        "en": "Mandarin",
+        "isVegan": false
+      }
+    ]
+  },
+  {
+    "date": "09.12.2026",
+    "dayOfWeek": "Wednesday",
+    "lunch": [
+      {
+        "tr": "Hanımağa Çorba",
+        "en": "Hanımağa Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Piliç Izgara ( Püre)",
+        "en": "Grilled Chicken (Mashed Potatoes)",
+        "isVegan": false
+      },
+      {
+        "tr": "İçli Köfte (Domates - Biber)",
+        "en": "Stuffed Meatballs (Tomato - Pepper)",
+        "isVegan": true
+      },
+      {
+        "tr": "Akdeniz Salata",
+        "en": "Mediterranean Salad",
+        "isVegan": false
+      },
+      {
+        "tr": "Elmalı Şarlot",
+        "en": "Apple Charlotte",
+        "isVegan": false
+      }
+    ],
+    "dinner": [
+      {
+        "tr": "Mantar Çorba",
+        "en": "Mushroom Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Kaşarlı Köfte (Sebze Haşlama)",
+        "en": "Meatballs with Cheese (Boiled Vegetables)",
+        "isVegan": false
+      },
+      {
+        "tr": "Lahana Kavurma",
+        "en": "Roasted Cabbage",
+        "isVegan": true
+      },
+      {
+        "tr": "Domatesli Pirinç Pilavı",
+        "en": "Rice with Tomatoes",
+        "isVegan": false
+      },
+      {
+        "tr": "Ayran",
+        "en": "Ayran",
+        "isVegan": false
+      }
+    ],
+    "alternative": [
+      {
+        "tr": "Kırmızı Mercimek Çorba",
+        "en": "Red Lentil Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Karışık Musakka",
+        "en": "Mixed Moussaka",
+        "isVegan": false
+      },
+      {
+        "tr": "Dana Haşlama",
+        "en": "Boiled Beef",
+        "isVegan": false
+      },
+      {
+        "tr": "Bulgur Pilavı",
+        "en": "Bulgur Rice",
+        "isVegan": false
+      },
+      {
+        "tr": "Erişte",
+        "en": "Noodles",
+        "isVegan": false
+      },
+      {
+        "tr": "Zeytinyağlı Brüksel Lahana",
+        "en": "Brussels Sprouts in Olive Oil",
+        "isVegan": false
+      },
+      {
+        "tr": "Karışık Salata",
+        "en": "Mixed Salad",
+        "isVegan": false
+      },
+      {
+        "tr": "Yoğurt",
+        "en": "Yogurt",
+        "isVegan": false
+      },
+      {
+        "tr": "Balkabaklı Cezerye",
+        "en": "Pumpkin Cezerye",
+        "isVegan": false
+      },
+      {
+        "tr": "Limonlu Keşkül",
+        "en": "Lemon Keşkül",
+        "isVegan": false
+      },
+      {
+        "tr": "Şekerpare",
+        "en": "Şekerpare",
+        "isVegan": false
+      },
+      {
+        "tr": "Muz",
+        "en": "Banana",
+        "isVegan": false
+      }
+    ]
+  },
+  {
+    "date": "10.12.2026",
+    "dayOfWeek": "Thursday",
+    "lunch": [
+      {
+        "tr": "Sebze Çorba",
+        "en": "Vegetable Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Etli Bezelye",
+        "en": "Peas with Meat",
+        "isVegan": false
+      },
+      {
+        "tr": "Bezelye",
+        "en": "Peas",
+        "isVegan": true
+      },
+      {
+        "tr": "Bulgur Pilavı",
+        "en": "Bulgur Rice",
+        "isVegan": false
+      },
+      {
+        "tr": "Yoğurt",
+        "en": "Yogurt",
+        "isVegan": false
+      }
+    ],
+    "dinner": [
+      {
+        "tr": "Ayranaşı Çorba",
+        "en": "Ayran Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Şehriyeli Güveç",
+        "en": "Casserole with Vermicelli",
+        "isVegan": false
+      },
+      {
+        "tr": "Yufkada Sebzeli Dolma",
+        "en": "Vegetable Stuffed in Phyllo",
+        "isVegan": true
+      },
+      {
+        "tr": "Amasra Salata",
+        "en": "Amasra Salad",
+        "isVegan": false
+      },
+      {
+        "tr": "Kemalpaşa Tatlısı",
+        "en": "Kemalpaşa Dessert",
+        "isVegan": false
+      }
+    ],
+    "alternative": [
+      {
+        "tr": "Börülce Çorba",
+        "en": "Black-Eyed Pea Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "İzmir Köfte",
+        "en": "İzmir Meatballs",
+        "isVegan": false
+      },
+      {
+        "tr": "Tavuk Sote",
+        "en": "Sautéed Chicken",
+        "isVegan": false
+      },
+      {
+        "tr": "Bahçıvan Usulü Makarna",
+        "en": "Gardener Style Pasta",
+        "isVegan": false
+      },
+      {
+        "tr": "Ispanaklı Gül Böreği",
+        "en": "Spinach Rose Pastry",
+        "isVegan": false
+      },
+      {
+        "tr": "Zeytinyağlı Brokoli",
+        "en": "Broccoli in Olive Oil",
+        "isVegan": false
+      },
+      {
+        "tr": "Bahçe Salata",
+        "en": "Garden Salad",
+        "isVegan": false
+      },
+      {
+        "tr": "Yoğurt",
+        "en": "Yogurt",
+        "isVegan": false
+      },
+      {
+        "tr": "Çikolatalı Puding",
+        "en": "Chocolate Pudding",
+        "isVegan": false
+      },
+      {
+        "tr": "Tarçınlı Muhallebi",
+        "en": "Cinnamon Pudding",
+        "isVegan": false
+      },
+      {
+        "tr": "Saklıköy Tatlısı",
+        "en": "Saklıköy Dessert",
+        "isVegan": false
+      },
+      {
+        "tr": "Portakal",
+        "en": "Orange",
+        "isVegan": false
+      }
+    ]
+  },
+  {
+    "date": "11.12.2026",
+    "dayOfWeek": "Friday",
+    "lunch": [
+      {
+        "tr": "Kereviz Çorba",
+        "en": "Celery Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Acem Köfte",
+        "en": "Acem Meatballs",
+        "isVegan": false
+      },
+      {
+        "tr": "Patlıcan",
+        "en": "Eggplant",
+        "isVegan": true
+      },
+      {
+        "tr": "Fettucini Arabiatta",
+        "en": "Fettuccine Arrabiata",
+        "isVegan": false
+      },
+      {
+        "tr": "Mandalina",
+        "en": "Mandarin",
+        "isVegan": false
+      }
+    ],
+    "dinner": [
+      {
+        "tr": "Anadolu Çorba",
+        "en": "Anatolian Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Mantarlı Tavuk Yahni",
+        "en": "Chicken Stew with Mushrooms",
+        "isVegan": false
+      },
+      {
+        "tr": "Mantar Sote",
+        "en": "Sautéed Mushrooms",
+        "isVegan": true
+      },
+      {
+        "tr": "Kaşarlı Cevizli Erişte",
+        "en": "Noodles with Cheese and Walnuts",
+        "isVegan": false
+      },
+      {
+        "tr": "Niş Salata",
+        "en": "Niş Salad",
+        "isVegan": false
+      }
+    ],
+    "alternative": [
+      {
+        "tr": "Kilis Çorba",
+        "en": "Kilis Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Türkmen Kebap",
+        "en": "Türkmen Kebab",
+        "isVegan": false
+      },
+      {
+        "tr": "Mantı (Yoğurt)",
+        "en": "Ravioli (Yogurt)",
+        "isVegan": false
+      },
+      {
+        "tr": "Mısırlı Pirinç Pilavı",
+        "en": "Rice with Corn",
+        "isVegan": false
+      },
+      {
+        "tr": "Peynirli Rulo Börek",
+        "en": "Cheese Roll Pastry",
+        "isVegan": false
+      },
+      {
+        "tr": "Zeytinyağlı Bamya",
+        "en": "Okra in Olive Oil",
+        "isVegan": false
+      },
+      {
+        "tr": "Kış Salata",
+        "en": "Winter Salad",
+        "isVegan": false
+      },
+      {
+        "tr": "Yoğurt",
+        "en": "Yogurt",
+        "isVegan": false
+      },
+      {
+        "tr": "Tiramisu",
+        "en": "Tiramisu",
+        "isVegan": false
+      },
+      {
+        "tr": "Portakallı Keşkül",
+        "en": "Orange Keşkül",
+        "isVegan": false
+      },
+      {
+        "tr": "Sarı Burma",
+        "en": "Sarı Burma",
+        "isVegan": false
+      },
+      {
+        "tr": "Elma",
+        "en": "Apple",
+        "isVegan": false
+      }
+    ]
+  },
+  {
+    "date": "12.12.2026",
+    "dayOfWeek": "Saturday",
+    "lunch": [
+      {
+        "tr": "Domates Çorba",
+        "en": "Tomato Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Yenibaharlı Hindi Kebap",
+        "en": "Allspice Turkey Kebab",
+        "isVegan": false
+      },
+      {
+        "tr": "Kuru Fasulye",
+        "en": "Baked Beans",
+        "isVegan": true
+      },
+      {
+        "tr": "Sebzeli Pirinç Pilavı",
+        "en": "Rice with Vegetables",
+        "isVegan": false
+      },
+      {
+        "tr": "Ayran",
+        "en": "Ayran",
+        "isVegan": false
+      }
+    ],
+    "dinner": [
+      {
+        "tr": "Gulaş Çorba",
+        "en": "Goulash Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Kabak Musakka (Yoğurt)",
+        "en": "Zucchini Moussaka (Yogurt)",
+        "isVegan": false
+      },
+      {
+        "tr": "Kabak Musakka",
+        "en": "Zucchini Moussaka",
+        "isVegan": true
+      },
+      {
+        "tr": "Fırın Makarna",
+        "en": "Baked Pasta",
+        "isVegan": false
+      },
+      {
+        "tr": "Krem Şokola",
+        "en": "Chocolate Cream",
+        "isVegan": false
+      }
+    ],
+    "alternative": [
+      {
+        "tr": "Alaca Çorba",
+        "en": "Alaca Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Kayseri Köfte (Püre)",
+        "en": "Kayseri Meatballs (Mashed Potatoes)",
+        "isVegan": false
+      },
+      {
+        "tr": "Piliç Stroganof",
+        "en": "Chicken Stroganoff",
+        "isVegan": false
+      },
+      {
+        "tr": "Meyhane Pilavı",
+        "en": "Meyhane Rice",
+        "isVegan": false
+      },
+      {
+        "tr": "Arpa Şehriye Pilavı",
+        "en": "Barley Vermicelli Rice",
+        "isVegan": false
+      },
+      {
+        "tr": "Karnabahar Kızartma (Yoğurt)",
+        "en": "Fried Cauliflower (Yogurt)",
+        "isVegan": false
+      },
+      {
+        "tr": "Akdeniz Salata",
+        "en": "Mediterranean Salad",
+        "isVegan": false
+      },
+      {
+        "tr": "Yoğurt",
+        "en": "Yogurt",
+        "isVegan": false
+      },
+      {
+        "tr": "Kardüşü",
+        "en": "Kardüşü",
+        "isVegan": false
+      },
+      {
+        "tr": "Çilekli Puding",
+        "en": "Strawberry Pudding",
+        "isVegan": false
+      },
+      {
+        "tr": "Cevizli Tatlı",
+        "en": "Walnut Dessert",
+        "isVegan": false
+      },
+      {
+        "tr": "Muz",
+        "en": "Banana",
+        "isVegan": false
+      }
+    ]
+  },
+  {
+    "date": "13.12.2026",
+    "dayOfWeek": "Sunday",
+    "lunch": [
+      {
+        "tr": "Maş Fasulyesi Çorba",
+        "en": "Mung Bean Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Piliç Roti (Patates Kavurma)",
+        "en": "Chicken Roti (Roasted Potatoes)",
+        "isVegan": false
+      },
+      {
+        "tr": "Fırın Patates",
+        "en": "Baked Potatoes",
+        "isVegan": true
+      },
+      {
+        "tr": "Karışık Salata",
+        "en": "Mixed Salad",
+        "isVegan": false
+      },
+      {
+        "tr": "Lokma Tatlısı",
+        "en": "Lokma Dessert",
+        "isVegan": false
+      }
+    ],
+    "dinner": [
+      {
+        "tr": "Minestrone Çorba",
+        "en": "Minestrone Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Tarhanalı Köfte",
+        "en": "Meatballs with Tarhana",
+        "isVegan": false
+      },
+      {
+        "tr": "Bezelye",
+        "en": "Peas",
+        "isVegan": true
+      },
+      {
+        "tr": "Bulgur Pilavı",
+        "en": "Bulgur Rice",
+        "isVegan": false
+      },
+      {
+        "tr": "Portakal",
+        "en": "Orange",
+        "isVegan": false
+      }
+    ],
+    "alternative": [
+      {
+        "tr": "Şafak Çorba",
+        "en": "Şafak Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Et Tiridi",
+        "en": "Meat Tiridi",
+        "isVegan": false
+      },
+      {
+        "tr": "Karışık Sebze Graten",
+        "en": "Mixed Vegetable Gratin",
+        "isVegan": false
+      },
+      {
+        "tr": "Patatesli Gül Böreği",
+        "en": "Potato Rose Pastry",
+        "isVegan": false
+      },
+      {
+        "tr": "Kaşarlı Cevizli Erişte",
+        "en": "Noodles with Cheese and Walnuts",
+        "isVegan": false
+      },
+      {
+        "tr": "Zeytinyağlı Enginar",
+        "en": "Artichoke in Olive Oil",
+        "isVegan": false
+      },
+      {
+        "tr": "Amasra Salata",
+        "en": "Amasra Salad",
+        "isVegan": false
+      },
+      {
+        "tr": "Yoğurt",
+        "en": "Yogurt",
+        "isVegan": false
+      },
+      {
+        "tr": "Köstebek Pasta",
+        "en": "Mole Cake",
+        "isVegan": false
+      },
+      {
+        "tr": "Krokanlı Muhallebi",
+        "en": "Praline Pudding",
+        "isVegan": false
+      },
+      {
+        "tr": "Çaykent Tatlısı",
+        "en": "Çaykent Dessert",
+        "isVegan": false
+      },
+      {
+        "tr": "Mandalina",
+        "en": "Mandarin",
+        "isVegan": false
+      }
+    ]
+  },
+  {
+    "date": "14.12.2026",
+    "dayOfWeek": "Monday",
+    "lunch": [
+      {
+        "tr": "Ezogelin Çorba",
+        "en": "Ezogelin Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Kıymalı Ispanak (Yoğurt)",
+        "en": "Spinach with Minced Meat (Yogurt)",
+        "isVegan": false
+      },
+      {
+        "tr": "Ispanak",
+        "en": "Spinach",
+        "isVegan": true
+      },
+      {
+        "tr": "Su Böreği",
+        "en": "Water Pastry",
+        "isVegan": false
+      },
+      {
+        "tr": "Elma",
+        "en": "Apple",
+        "isVegan": false
+      }
+    ],
+    "dinner": [
+      {
+        "tr": "Yoğurt Çorba",
+        "en": "Yogurt Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Sebzeli Et Sote",
+        "en": "Sautéed Meat with Vegetables",
+        "isVegan": false
+      },
+      {
+        "tr": "Nohut",
+        "en": "Chickpeas",
+        "isVegan": true
+      },
+      {
+        "tr": "Domatesli Pirinç Pilavı",
+        "en": "Rice with Tomatoes",
+        "isVegan": false
+      },
+      {
+        "tr": "Pancarlı Bahçe Salata",
+        "en": "Garden Salad with Beetroot",
+        "isVegan": false
+      }
+    ],
+    "alternative": [
+      {
+        "tr": "Bulgur Çorba",
+        "en": "Bulgur Soup",
+        "isVegan": false
+      },
+      {
+        "tr": "Soya Soslu Tavuk(Kajun Baharatlı Patates Parizyen)",
+        "en": "Chicken with Soy Sauce (Cajun Spiced Parisienne Potatoes)",
+        "isVegan": false
+      },
+      {
+        "tr": "Madalyon Köfte",
+        "en": "Medallion Meatballs",
+        "isVegan": false
+      },
+      {
+        "tr": "Arpa Şehriye Pilavı",
+        "en": "Barley Vermicelli Rice",
+        "isVegan": false
+      },
+      {
+        "tr": "Pesto Soslu Makarna",
+        "en": "Pasta with Pesto Sauce",
+        "isVegan": false
+      },
+      {
+        "tr": "Zeytinyağlı Taze Fasulye",
+        "en": "Green Beans in Olive Oil",
+        "isVegan": false
+      },
+      {
+        "tr": "Niş Salata",
+        "en": "Niş Salad",
+        "isVegan": false
+      },
+      {
+        "tr": "Yoğurt",
+        "en": "Yogurt",
+        "isVegan": false
+      },
+      {
+        "tr": "Ekler Pasta",
+        "en": "Eclair",
+        "isVegan": false
+      },
+      {
+        "tr": "Kahveli Keşkül",
+        "en": "Coffee Keşkül",
+        "isVegan": false
+      },
+      {
+        "tr": "Haşhaşlı Revani",
+        "en": "Revani with Poppy Seeds",
+        "isVegan": false
+      },
+      {
+        "tr": "Muz",
+        "en": "Banana",
+        "isVegan": false
+      }
+    ]
+  }
+]
