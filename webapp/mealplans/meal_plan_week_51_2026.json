@@ -10,7 +10,7 @@
       },
       {
         "tr": "Kıymalı Ispanak (Yoğurt)",
-        "en": "Spinach with Minced Meat (Yogurt)",
+        "en": "Minced Spinach with Yogurt",
         "isVegan": false
       },
       {
@@ -37,7 +37,7 @@
       },
       {
         "tr": "Sebzeli Et Sote",
-        "en": "Sauteed Meat with Vegetables",
+        "en": "Sauted Meat with Vegetables",
         "isVegan": false
       },
       {
@@ -52,7 +52,7 @@
       },
       {
         "tr": "Pancarlı Bahçe Salata",
-        "en": "Garden Salad with Beetroot",
+        "en": "Garden Salad with Beets",
         "isVegan": false
       }
     ],
@@ -64,7 +64,7 @@
       },
       {
         "tr": "Soya Soslu Tavuk(Kajun Baharatlı Patates Parizyen)",
-        "en": "Chicken with Soy Sauce (Cajun Spiced Parisienne Potatoes)",
+        "en": "Soy Sauce Chicken (Cajun Spiced Parisienne Potatoes)",
         "isVegan": false
       },
       {
@@ -84,7 +84,7 @@
       },
       {
         "tr": "Zeytinyağlı Taze Fasulye",
-        "en": "Fresh Green Beans in Olive Oil",
+        "en": "Green Beans in Olive Oil",
         "isVegan": false
       },
       {
@@ -255,7 +255,7 @@
       },
       {
         "tr": "Mantar Sote",
-        "en": "Sauteed Mushrooms",
+        "en": "Sauted Mushrooms",
         "isVegan": true
       },
       {
@@ -392,7 +392,7 @@
     "dinner": [
       {
         "tr": "Yarma Çorba",
-        "en": "Yarma Soup",
+        "en": "Cracked Wheat Soup",
         "isVegan": false
       },
       {
@@ -407,7 +407,7 @@
       },
       {
         "tr": "Patatesli Gül Böreği",
-        "en": "Potato Rose Pastry",
+        "en": "Rose Pastry with Potatoes",
         "isVegan": false
       },
       {
@@ -517,7 +517,7 @@
       },
       {
         "tr": "Kekik Soslu Sebzeli Tavuk",
-        "en": "Chicken with Thyme Sauce and Vegetables",
+        "en": "Chicken with Vegetables and Thyme Sauce",
         "isVegan": false
       },
       {
@@ -549,7 +549,7 @@
       },
       {
         "tr": "Terbiyeli Köfte",
-        "en": "Meatballs with Egg-Lemon Sauce",
+        "en": "Meatballs in Lemon-Egg Sauce",
         "isVegan": false
       },
       {
@@ -564,7 +564,7 @@
       },
       {
         "tr": "Zeytinyağlı Taze Fasulye",
-        "en": "Fresh Green Beans in Olive Oil",
+        "en": "Green Beans in Olive Oil",
         "isVegan": false
       },
       {
@@ -610,7 +610,7 @@
       },
       {
         "tr": "Pideli Köfte",
-        "en": "Meatballs with Pita",
+        "en": "Meatballs with Pita Bread",
         "isVegan": false
       },
       {
@@ -625,7 +625,7 @@
       },
       {
         "tr": "Aşure",
-        "en": "Asure",
+        "en": "Noah's Pudding",
         "isVegan": false
       }
     ],
@@ -772,7 +772,7 @@
       },
       {
         "tr": "Pudingli Pasta",
-        "en": "Pudding Cake",
+        "en": "Cake with Pudding",
         "isVegan": false
       }
     ],
@@ -789,7 +789,7 @@
       },
       {
         "tr": "Fıstıklı Tavuk",
-        "en": "Chicken with Pistachio",
+        "en": "Chicken with Pistachios",
         "isVegan": false
       },
       {
@@ -804,12 +804,12 @@
       },
       {
         "tr": "Şakşuka (Yoğurt)",
-        "en": "Shakshuka (Yogurt)",
+        "en": "Shakshouka (Yogurt)",
         "isVegan": false
       },
       {
         "tr": "Pancarlı Bahçe Salata",
-        "en": "Garden Salad with Beetroot",
+        "en": "Garden Salad with Beets",
         "isVegan": false
       },
       {
@@ -865,7 +865,7 @@
       },
       {
         "tr": "Şöbiyet",
-        "en": "Sobiyet",
+        "en": "Sobiyet Dessert",
         "isVegan": false
       }
     ],
@@ -904,12 +904,12 @@
       },
       {
         "tr": "Et Sote (Bulgur Pilavı)",
-        "en": "Sauteed Meat (Bulgur Pilaf)",
+        "en": "Sauted Meat (Bulgur Pilaf)",
         "isVegan": false
       },
       {
         "tr": "Mantı (Yoğurt)",
-        "en": "Manti (Yogurt)",
+        "en": "Ravioli (Yogurt)",
         "isVegan": false
       },
       {
